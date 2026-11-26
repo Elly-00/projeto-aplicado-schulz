@@ -1,0 +1,3 @@
+Certificados de exemplo emitidos nos testes de desenvolvimento.
+Os registros dos testes manuais no Windows estao em ../evidencias_windows.
+Os PDFs gerados no computador durante o novo teste ficam em %LOCALAPPDATA%\SchulzCalibracao.

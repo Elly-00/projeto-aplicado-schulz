@@ -1,0 +1,32 @@
+[
+  {
+    "pacote": "openpyxl",
+    "versao": "3.1.5",
+    "arquivo": "openpyxl-3.1.5-py2.py3-none-any.whl",
+    "sha256": "5282c12b107bffeef825f4617dc029afaf41d0ea60823bbb665ef3079dc79de2"
+  },
+  {
+    "pacote": "reportlab",
+    "versao": "4.4.9",
+    "arquivo": "reportlab-4.4.9-py3-none-any.whl",
+    "sha256": "68e2d103ae8041a37714e8896ec9b79a1c1e911d68c3bd2ea17546568cf17bfd"
+  },
+  {
+    "pacote": "et-xmlfile",
+    "versao": "2.0.0",
+    "arquivo": "et_xmlfile-2.0.0-py3-none-any.whl",
+    "sha256": "7a91720bc756843502c3b7504c77b8fe44217c85c537d85037f0f536151b2caa"
+  },
+  {
+    "pacote": "pillow",
+    "versao": "11.3.0",
+    "arquivo": "pillow-11.3.0-cp312-cp312-win_amd64.whl",
+    "sha256": "a6444696fce635783440b7f7a9fc24b3ad10a9ea3f0ab66c5905be1c19ccf17d"
+  },
+  {
+    "pacote": "charset-normalizer",
+    "versao": "3.4.4",
+    "arquivo": "charset_normalizer-3.4.4-cp312-cp312-win_amd64.whl",
+    "sha256": "a79cfe37875f822425b89a82333404539ae63dbdddf97f84dcbc3d339aae9525"
+  }
+]

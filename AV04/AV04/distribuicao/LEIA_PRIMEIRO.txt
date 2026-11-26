@@ -1,0 +1,14 @@
+SCHULZ CALIBRACAO - MVP ACADEMICO AV04
+
+1. Extraia TODO o ZIP antes de abrir.
+2. Abra Schulz_Calibracao.exe no Windows 10/11 de 64 bits.
+3. Mantenha as pastas runtime e app ao lado do executavel.
+4. Selecione a planilha preenchida em ../entradas e importe.
+
+Python e bibliotecas estao incluidos; Excel e internet nao sao necessarios para operar.
+Dados e PDFs ficam em %LOCALAPPDATA%\SchulzCalibracao.
+Erros de inicio ficam em erro_inicializacao.txt nessa pasta.
+
+Validacao: testes manuais realizados em Windows 11 Pro em 26/11/2026: importacao, PDF, historico, aprovacao, reprovacao e bloqueio RN13.
+Os documentos sao academicos e nao possuem assinatura ou validade industrial.
+Leia o manual completo antes de utilizar.

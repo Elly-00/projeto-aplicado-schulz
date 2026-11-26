@@ -1,0 +1,12 @@
+EVIDENCIA DE BUILD - AV04
+Data de preparacao do executavel: 25/11/2026
+Metodo: compilacao cruzada do inicializador C para Windows x86-64.
+Compilador observado: x86_64-w64-mingw32-gcc-posix GCC 14-posix.
+Comando: x86_64-w64-mingw32-gcc-posix -municode -mwindows -Os -static -o distribuicao/Schulz_Calibracao.exe launcher_windows.c
+Resultado: binario PE32+ Windows GUI, x86-64. O aviso de redefinicao de UNICODE nao impediu a compilacao.
+Runtime: CPython 3.12.10 Windows embeddable, Tcl/Tk da mesma versao e wheels Windows.
+Fontes do runtime: https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip
+Tcl/Tk: https://www.python.org/ftp/python/3.12.10/amd64/tcltk.msi
+Pacotes: PyPI; nomes, versoes e SHA-256 em dependencias.json.
+Validacao funcional: testes manuais do pacote realizados em Windows 11 Pro em 26/11/2026. Evidencias em ../evidencias_windows.
+Nao houve execucao de PyInstaller nem GitHub Actions nesta preparacao.

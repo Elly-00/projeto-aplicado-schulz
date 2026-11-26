@@ -1,0 +1,4 @@
+entrega/AV04/launcher_windows.c:1:9: warning: "UNICODE" redefined
+    1 | #define UNICODE
+      |         ^~~~~~~
+<command-line>: note: this is the location of the previous definition
