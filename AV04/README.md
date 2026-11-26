@@ -35,3 +35,5 @@ O Report bruto declara MMC 500008; o cadastro e o modelo usam 500.011. A aplica�
 
 Atualizamos o repositório com os arquivos da AV04, preservando o histórico das entregas anteriores. 
 
+Repositório do projeto: https://github.com/Elly-00/projeto-aplicado-schulz
+

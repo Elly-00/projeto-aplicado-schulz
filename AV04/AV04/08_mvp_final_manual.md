@@ -153,7 +153,7 @@ Os casos sintéticos verificam as situações de aprovação e reprovação. As 
 
 Em 26/11/2026, realizamos os testes manuais em Windows 11 Pro, versão 26H2, compilação 26300.9711. Verificamos a abertura do programa, o processamento da planilha com 8 características aprovadas e 6 reprovadas e a abertura do PDF gerado. Após fecharmos e reabrirmos a aplicação, confirmamos que o certificado permaneceu salvo e pôde ser aberto pelo histórico. Testamos os exemplos sintéticos de aprovação e reprovação e verificamos o bloqueio RN13 para padrão divergente. Observamos um tempo aproximado de 1 segundo para gerar o PDF, sem cronometragem formal. Registramos os resultados nos prints e no arquivo de testes em AV04/evidencias_windows.
 
-Repositório do projeto: https://github.com/devcarolin/mvp-schulz.
+Repositório do projeto: https://github.com/Elly-00/projeto-aplicado-schulz.
 
 ![Exemplo sintético aprovado no Windows](evidencias_windows/04_exemplo_aprovado.jpeg)
 
