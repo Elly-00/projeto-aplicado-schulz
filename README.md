@@ -18,6 +18,7 @@ certificados de calibração.
 - [AV03](AV03/): primeira versão do MVP e sua documentação.
 - [AV04](AV04/): versão final do MVP, documentação, aplicação para
   Windows e evidências de testes.
+- [AV05](Schulz_AV05/): apresentação do pitch técnico-comercial e documento de entrega com os links do vídeo e do repositório final.  
 
 ## Como executar a versão final
 
